@@ -1,0 +1,152 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #090909;
+    color: #fff;
+}
+
+
+.hero {
+    height: 100vh;
+    background:
+        linear-gradient(rgba(0, 0, 0, .7), rgba(0, 0, 0, .8)),
+        url('stage.jpg');
+    background-size: cover;
+}
+
+.hero-content {
+    text-align: center;
+    padding-top: 20%;
+}
+
+.hero-content h1 {
+    font-size: 70px;
+    color: red;
+}
+
+nav {
+    text-align: center;
+    padding: 20px;
+    background: rgba(165, 63, 203, 0.4);
+}
+
+nav a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    padding: 40px;
+}
+a {
+color: #ffffff;
+text-decoration: underline;
+}
+
+.card {
+    height: 320px;
+    border-radius: 18px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    background-size: cover;
+}
+
+.valorant {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, .5), rgba(0, 0, 0, .7)),
+        url('loud.jpg');
+}
+
+.cs {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, .5), rgba(0, 0, 0, .7)),
+        url('FuriaCS.jpg');
+
+}
+
+.fifa {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, .5), rgba(0, 0, 0, .7)),
+        url('StageFIfa.webp');
+}
+
+.info {
+    padding: 40px;
+    text-align: center;
+}
+
+.contact {
+    padding: 50px;
+    background:
+        linear-gradient(rgba(0, 0, 0, .75), rgba(0, 0, 0, .75)),
+        url('arena.jpg');
+    background-size: cover;
+}
+
+form {
+    max-width: 700px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    background: rgba(0, 0, 0, .75);
+    padding: 25px;
+    border-radius: 15px;
+}
+
+input,
+select,
+textarea,
+button {
+    padding: 12px;
+    border-radius: 8px;
+}
+
+button {
+    background: #c00;
+    color: white;
+    border: none;
+}
+
+.footer {
+    text-align: center;
+    padding: 10px;
+    background: rgba(0, 0, 0, 0.4);
+}
+
+.tabela-bg {
+    min-height: 100vh;
+    padding: 40px;
+    background:
+        linear-gradient(rgba(0, 0, 0, .8), rgba(0, 0, 0, .8)),
+        url('arena.jpg');
+    background-size: cover;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: rgba(0, 0, 0, .75);
+}
+
+th {
+    background: #b00000;
+}
+
+th,
+td {
+    padding: 14px;
+    border: 1px solid #333;
+}
+
+tr:hover {
+    background: rgba(255, 0, 0, .12);
+}
+
